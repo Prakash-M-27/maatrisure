@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "866384076993",
+    "project_id": "maatrisure-a33e4",
+    "storage_bucket": "maatrisure-a33e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866384076993:android:ed3e9533fecc272c05f440",
+        "android_client_info": {
+          "package_name": "com.example.maatrisure_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "866384076993-bjiu9h2vkf7p99gnrrqpendrmpu8c80d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.maatrisure_app",
+            "certificate_hash": "560867093128033203f7d9a365909d93e48948fd"
+          }
+        },
+        {
+          "client_id": "866384076993-q3kfh7mhc5a29f9qg6akeh82np1efadm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7rbRH-WXQbYzcelEq8-ALNMpxHp-6Bwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "866384076993-q3kfh7mhc5a29f9qg6akeh82np1efadm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "866384076993-5q76ren4osi4iuui16nsh9i2kiupcio6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.maatrisureApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866384076993:android:db9b2877ad0caa0d05f440",
+        "android_client_info": {
+          "package_name": "com.maatri.maatrisure"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "866384076993-q3kfh7mhc5a29f9qg6akeh82np1efadm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7rbRH-WXQbYzcelEq8-ALNMpxHp-6Bwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "866384076993-q3kfh7mhc5a29f9qg6akeh82np1efadm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "866384076993-5q76ren4osi4iuui16nsh9i2kiupcio6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.maatrisureApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
